@@ -1,4 +1,4 @@
-# KisanSaaf — Android Studio Setup Guide
+# ParaliMitra — Android Studio Setup Guide
 
 ## What's in this version
 - Phone number OTP login (Firebase Auth)
@@ -14,7 +14,7 @@
 ## File structure
 
 ```
-kisansaaf/
+paralimitra/
 ├── pubspec.yaml
 ├── firestore.rules                    ← Deploy to Firebase console
 ├── lib/
@@ -47,7 +47,7 @@ kisansaaf/
 2. During install, also install the Android SDK (default option)
 3. Open Android Studio → New Flutter Project → Flutter
 4. SDK path: wherever you have Flutter installed (e.g. C:\flutter)
-5. Name: `kisansaaf`, Package: `com.yourname.kisansaaf`
+5. Name: `paralimitra`, Package: `com.yourname.paralimitra`
 6. Copy all files from this folder into the project, replacing the generated ones
 
 ---
@@ -56,7 +56,7 @@ kisansaaf/
 
 ### 2a. Create project
 1. Go to: https://console.firebase.google.com
-2. Add project → name: "KisanSaaf" → Create
+2. Add project → name: "paralimitra" → Create
 3. Disable Google Analytics (optional, not needed)
 
 ### 2b. Enable Phone Authentication
@@ -70,8 +70,8 @@ This prevents real SMS being sent while testing.
 
 ### 2d. Add Android app
 Firebase console → Project settings (gear icon) → Add app → Android
-- Package name: `com.yourname.kisansaaf` (must match exactly)
-- App nickname: KisanSaaf Android
+- Package name: `com.yourname.paralimitra` (must match exactly)
+- App nickname: ParaliMitra Android
 - Download `google-services.json`
 - Place `google-services.json` in: `android/app/google-services.json`
 
@@ -130,7 +130,7 @@ Add these lines INSIDE `<manifest>`, BEFORE `<application>`:
 ## Step 6 — Install packages and run
 
 ```bash
-cd kisansaaf
+cd paralimitra
 flutter pub get
 flutter run
 ```
