@@ -1,0 +1,314 @@
+{
+  "@@locale": "en",
+  "appTitle": "ParaliMitra",
+  "navAirQuality": "Air Quality",
+  "navStrawMarket": "Straw Market",
+  "navRentMachine": "Rent Machine",
+  "navProfile": "Profile",
+  "startupFailed": "Startup failed",
+  "phoneWelcome": "Welcome to\nParaliMitra",
+  "enterMobileToContinue": "Enter your mobile number to continue.",
+  "mobileNumber": "Mobile number",
+  "sendOtp": "Send OTP",
+  "otpAgreement": "By continuing you agree to receive an OTP on this number. Standard SMS rates may apply.",
+  "verifyOtpTitle": "Verify OTP",
+  "enter6DigitCode": "Enter the 6-digit code",
+  "sentToPhone": "Sent to {phone}",
+  "@sentToPhone": {
+    "placeholders": {
+      "phone": {}
+    }
+  },
+  "otpVerifiedOpening": "OTP verified. Opening dashboard...",
+  "otpVerifiedSuccess": "OTP verified successfully.",
+  "verifyContinue": "Verify & continue",
+  "sending": "Sending...",
+  "resendOtpIn": "Resend OTP in {seconds}s",
+  "@resendOtpIn": {
+    "placeholders": {
+      "seconds": {}
+    }
+  },
+  "resendOtp": "Resend OTP",
+  "wrongNumberGoBack": "Wrong number? Go back",
+  "airQualityTitle": "Air Quality",
+  "currentPm25": "Current PM2.5",
+  "noAqData": "No AQ data available right now.",
+  "locationLabel": "Location: {location}",
+  "@locationLabel": {
+    "placeholders": {
+      "location": {}
+    }
+  },
+  "farmWeather": "Farm weather",
+  "tempLabel": "Temp",
+  "humidityLabel": "Humidity",
+  "windLabel": "Wind",
+  "rainChanceLabel": "Rain chance",
+  "rainLabel": "Rain",
+  "farmerAdvisories": "Farmer advisories",
+  "refresh": "Refresh",
+  "aqCategoryGood": "Good",
+  "aqCategoryModerate": "Moderate",
+  "aqCategoryUnhealthySensitive": "Unhealthy for sensitive groups",
+  "aqCategoryUnhealthy": "Unhealthy",
+  "aqCategoryVeryUnhealthy": "Very unhealthy",
+  "tipRainLikely": "Rain likely soon. Avoid spraying and keep harvested straw covered.",
+  "tipStrongWind": "Strong wind expected. Postpone pesticide spraying and secure loose sheets.",
+  "tipHighHeat": "High heat stress risk. Prefer irrigation in early morning or evening.",
+  "tipHighHumidity": "Humidity is high. Monitor crops for fungal disease signs.",
+  "tipStableWeather": "Weather is stable now. Good window for routine field operations.",
+  "myProfile": "My profile",
+  "signOut": "Sign out",
+  "signOutConfirmTitle": "Sign out?",
+  "signOutConfirmMessage": "You will need to log in again with your phone number.",
+  "cancel": "Cancel",
+  "appearance": "Appearance",
+  "darkMode": "Dark mode",
+  "darkModeSubtitle": "Use darker colors across the app",
+  "language": "Language",
+  "languageSubtitle": "Choose app language",
+  "displayName": "Display name",
+  "nameUpdated": "Name updated!",
+  "addYourName": "Add your name",
+  "save": "Save",
+  "myStrawListings": "My straw listings",
+  "myMachineListings": "My machine listings",
+  "noStrawListingsYet": "No straw listings yet",
+  "noMachineListingsYet": "No machine listings yet",
+  "available": "Available",
+  "unavailable": "Unavailable",
+  "incomingRequests": "Incoming requests",
+  "noIncomingRequestsYet": "No incoming requests yet",
+  "requestAccepted": "Request accepted",
+  "requestRejected": "Request rejected",
+  "requestCancelled": "Request cancelled",
+  "myApplications": "My applications",
+  "noApplicationsYet": "You have not applied to any listings yet",
+  "noRequestsForStatus": "No {status} requests",
+  "@noRequestsForStatus": {
+    "placeholders": {
+      "status": {}
+    }
+  },
+  "filterAll": "All",
+  "statusPending": "Pending",
+  "statusAccepted": "Accepted",
+  "statusRejected": "Rejected",
+  "statusCancelled": "Cancelled",
+  "reject": "Reject",
+  "accept": "Accept",
+  "buyerLabel": "Buyer: {phone}",
+  "@buyerLabel": {
+    "placeholders": {
+      "phone": {}
+    }
+  },
+  "strawRequestSummary": "Straw: {qty} t at Rs {price}/t",
+  "@strawRequestSummary": {
+    "placeholders": {
+      "qty": {},
+      "price": {}
+    }
+  },
+  "machineRequestSummary": "{type} at Rs {rate}/acre",
+  "@machineRequestSummary": {
+    "placeholders": {
+      "type": {},
+      "rate": {}
+    }
+  },
+  "machineFallbackName": "Machine",
+  "strawRequestTitle": "Straw request: {qty} t",
+  "@strawRequestTitle": {
+    "placeholders": {
+      "qty": {}
+    }
+  },
+  "machineRequestTitle": "Machine request: {type}",
+  "@machineRequestTitle": {
+    "placeholders": {
+      "type": {}
+    }
+  },
+  "sellerLabel": "Seller: {phone}",
+  "@sellerLabel": {
+    "placeholders": {
+      "phone": {}
+    }
+  },
+  "apply": "Apply",
+  "applyForStrawStock": "Apply for straw stock",
+  "applyForMachine": "Apply for machine",
+  "requiredTonnes": "Required tonnes",
+  "applicationSubmittedToSeller": "Application submitted to seller.",
+  "applicationSubmittedToOwner": "Application submitted to owner.",
+  "rateDealTitle": "Rate this deal",
+  "experienceWith": "How was your experience with {name}?",
+  "@experienceWith": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "reviewNoteOptional": "Review note (optional)",
+  "submitRating": "Submit rating",
+  "ratingSubmittedThanks": "Thanks! Rating submitted.",
+  "couldNotOpenWhatsApp": "Could not open WhatsApp.",
+  "filterListings": "Filter listings",
+  "searchDistrict": "Search district",
+  "filter": "Filter",
+  "reset": "Reset",
+  "noListingsMatchFilters": "No listings match your filters.",
+  "districtFilterChip": "District: {district}",
+  "@districtFilterChip": {
+    "placeholders": {
+      "district": {}
+    }
+  },
+  "priceFilterChip": "Price: Rs {min}-Rs {max}",
+  "@priceFilterChip": {
+    "placeholders": {
+      "min": {},
+      "max": {}
+    }
+  },
+  "qtyFilterChip": "Qty: {min}-{max} t",
+  "@qtyFilterChip": {
+    "placeholders": {
+      "min": {},
+      "max": {}
+    }
+  },
+  "pricePerTonneRange": "Price per tonne (Rs {min} - Rs {max})",
+  "@pricePerTonneRange": {
+    "placeholders": {
+      "min": {},
+      "max": {}
+    }
+  },
+  "quantityTonnesRange": "Quantity in tonnes ({min} - {max})",
+  "@quantityTonnesRange": {
+    "placeholders": {
+      "min": {},
+      "max": {}
+    }
+  },
+  "shareOnWhatsApp": "Share on WhatsApp",
+  "applyForThisStock": "Apply for this stock",
+  "applyForThisMachine": "Apply for this machine",
+  "markDealDoneAndRate": "Mark deal done & rate",
+  "sendApplicationToMachineOwner": "Send application to {owner} for {machine}?",
+  "@sendApplicationToMachineOwner": {
+    "placeholders": {
+      "owner": {},
+      "machine": {}
+    }
+  },
+  "strawMarketplaceTitle": "Straw marketplace",
+  "allListingsTab": "All listings",
+  "myListingsTab": "My listings",
+  "sellStraw": "Sell straw",
+  "deleteListingTitle": "Delete listing?",
+  "deleteListingMessage": "This will permanently remove your listing. This action cannot be undone.",
+  "delete": "Delete",
+  "listingDeleted": "Listing deleted",
+  "listingPosted": "Listing posted!",
+  "listingUpdated": "Listing updated!",
+  "myStrawEmpty": "You haven't listed any straw yet.",
+  "noListingsYet": "No listings yet",
+  "beFirstSellStraw": "Be the first farmer to sell straw instead of burning it.",
+  "listMyStraw": "List my straw",
+  "youTag": "You",
+  "tonnesValue": "{value} tonnes",
+  "@tonnesValue": {
+    "placeholders": {
+      "value": {}
+    }
+  },
+  "totalValueLabel": "Total value: Rs {value}",
+  "@totalValueLabel": {
+    "placeholders": {
+      "value": {}
+    }
+  },
+  "changeHistory": "Change history",
+  "edit": "Edit",
+  "newLabel": "New",
+  "editListing": "Edit listing",
+  "listYourStraw": "List your straw",
+  "yourName": "Your name",
+  "districtExample": "District (e.g. Patiala)",
+  "qtyTonnesShort": "Qty (tonnes)",
+  "pricePerTonneShort": "Price/tonne (Rs)",
+  "enterValidPhoneNumber": "Enter valid phone number",
+  "postListing": "Post listing",
+  "rentMachineTitle": "Rent a machine",
+  "findMachinesTab": "Find machines",
+  "myMachinesTab": "My machines",
+  "listMyMachine": "List my machine",
+  "removeMachineListingTitle": "Remove machine listing?",
+  "removeMachineListingMessage": "This will permanently remove your machine from the listings.",
+  "listingRemoved": "Listing removed",
+  "machineListed": "Machine listed!",
+  "myMachinesEmpty": "You haven't listed any machines yet.",
+  "noMachinesListedYet": "No machines listed yet",
+  "ownHappySeederPrompt": "Own a Happy Seeder? List it and earn Rs 1,500-2,500/acre.",
+  "perAcre": "/ acre",
+  "editMachine": "Edit machine",
+  "listYourMachine": "List your machine",
+  "machineType": "Machine type",
+  "ownerName": "Owner name",
+  "district": "District",
+  "ratePerAcre": "Rate per acre (Rs)",
+  "descriptionOptional": "Description (optional)",
+  "notesOptional": "Notes (optional)",
+  "contactPhone": "Contact phone",
+  "enterValidNumber": "Enter valid number",
+  "availableNow": "Available now",
+  "visibleToAllFarmers": "Visible to all farmers",
+  "hiddenFromSearch": "Hidden from search",
+  "listMachine": "List machine",
+
+  "listingExpired": "Listing Expired",
+  "renewListing": "Renew for 60 Days",
+  "listingRenewed": "Listing renewed successfully",
+  "expiresInDays": "Expires in {days} days",
+  "@expiresInDays": {
+    "placeholders": {
+      "days": {}
+    }
+  },
+
+  "navSchemes": "Schemes",
+  "schemesTitle": "Govt. Schemes",
+  "schemesInfoBanner": "Tap a scheme to see details. Call the helpline to apply or learn more.",
+  "callHelpline": "Call Helpline",
+  "benefitLabel": "Benefit",
+  "eligibilityLabel": "Eligibility",
+
+  "scheme1Name": "CRMC – Crop Residue Management",
+  "scheme1Desc": "Central Sector Scheme on Crop Residue Management provides 50% subsidy on straw management machinery including Happy Seeder, Super Seeder, Straw Baler, and Paddy Straw Chopper. Implemented through PADB in Punjab.",
+  "scheme1Benefit": "50% subsidy, up to Rs 1.25 lakh per machine",
+  "scheme1Eligibility": "Individual farmers, FPOs, and cooperative societies in Punjab",
+
+  "scheme2Name": "PADB Equipment Loan",
+  "scheme2Desc": "Punjab Agricultural Development Board offers low-interest loans for purchasing straw management equipment. Repayment periods up to 7 years with subsidised interest rates for eligible farmers.",
+  "scheme2Benefit": "Low-interest loan, up to Rs 10 lakh",
+  "scheme2Eligibility": "Punjab farmers with valid Kisan Credit Card or land record",
+
+  "scheme3Name": "Custom Hiring Centre (CHC) Subsidy",
+  "scheme3Desc": "40% subsidy (up to Rs 40 lakh) for setting up Custom Hiring Centres equipped with straw management machinery. CHCs can rent machines to nearby farmers, making equipment accessible without individual ownership.",
+  "scheme3Benefit": "40% subsidy, up to Rs 40 lakh for CHC setup",
+  "scheme3Eligibility": "Farmer Producer Organisations (FPOs), cooperatives, and registered groups",
+
+  "scheme4Name": "SM-SHAM In-Situ Incentive",
+  "scheme4Desc": "Punjab Government's in-situ straw management scheme provides a direct incentive to farmers who manage paddy straw in-field instead of burning it. Amount credited directly to bank account via DBT after verification by agriculture officer.",
+  "scheme4Benefit": "Rs 2,500 per acre, paid via DBT",
+  "scheme4Eligibility": "All Punjab farmers who adopt in-situ straw management. Contact your District Agriculture Officer.",
+
+  "scheme5Name": "KVK Free Training",
+  "scheme5Desc": "Krishi Vigyan Kendras (KVKs) across Punjab offer free training on Happy Seeder operation, straw baling techniques, and alternate straw disposal methods. Training includes hands-on field demonstrations.",
+  "scheme5Benefit": "Free training and field demonstrations",
+  "scheme5Eligibility": "All farmers. Contact your nearest KVK for schedule."
+}
+

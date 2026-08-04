@@ -1,0 +1,314 @@
+{
+  "@@locale": "hi",
+  "appTitle": "परालीमित्र",
+  "navAirQuality": "वायु गुणवत्ता",
+  "navStrawMarket": "पराली बाजार",
+  "navRentMachine": "मशीन किराया",
+  "navProfile": "प्रोफाइल",
+  "startupFailed": "ऐप शुरू नहीं हो पाया",
+  "phoneWelcome": "परालीमित्र में\nआपका स्वागत है",
+  "enterMobileToContinue": "जारी रखने के लिए अपना मोबाइल नंबर दर्ज करें।",
+  "mobileNumber": "मोबाइल नंबर",
+  "sendOtp": "ओटीपी भेजें",
+  "otpAgreement": "जारी रखने पर इस नंबर पर ओटीपी प्राप्त करने की सहमति मानी जाएगी। एसएमएस शुल्क लागू हो सकते हैं।",
+  "verifyOtpTitle": "ओटीपी सत्यापित करें",
+  "enter6DigitCode": "6 अंकों का कोड दर्ज करें",
+  "sentToPhone": "{phone} पर भेजा गया",
+  "@sentToPhone": {
+    "placeholders": {
+      "phone": {}
+    }
+  },
+  "otpVerifiedOpening": "ओटीपी सत्यापित हुआ। डैशबोर्ड खुल रहा है...",
+  "otpVerifiedSuccess": "ओटीपी सफलतापूर्वक सत्यापित हुआ।",
+  "verifyContinue": "सत्यापित करें और आगे बढ़ें",
+  "sending": "भेजा जा रहा है...",
+  "resendOtpIn": "{seconds} सेकंड में ओटीपी दोबारा भेजें",
+  "@resendOtpIn": {
+    "placeholders": {
+      "seconds": {}
+    }
+  },
+  "resendOtp": "ओटीपी दोबारा भेजें",
+  "wrongNumberGoBack": "गलत नंबर? वापस जाएं",
+  "airQualityTitle": "वायु गुणवत्ता",
+  "currentPm25": "वर्तमान PM2.5",
+  "noAqData": "अभी वायु गुणवत्ता डेटा उपलब्ध नहीं है।",
+  "locationLabel": "स्थान: {location}",
+  "@locationLabel": {
+    "placeholders": {
+      "location": {}
+    }
+  },
+  "farmWeather": "खेती का मौसम",
+  "tempLabel": "तापमान",
+  "humidityLabel": "नमी",
+  "windLabel": "हवा",
+  "rainChanceLabel": "बारिश की संभावना",
+  "rainLabel": "बारिश",
+  "farmerAdvisories": "किसान सलाह",
+  "refresh": "रीफ्रेश",
+  "aqCategoryGood": "अच्छा",
+  "aqCategoryModerate": "मध्यम",
+  "aqCategoryUnhealthySensitive": "संवेदनशील लोगों के लिए अस्वस्थ",
+  "aqCategoryUnhealthy": "अस्वस्थ",
+  "aqCategoryVeryUnhealthy": "बहुत अस्वस्थ",
+  "tipRainLikely": "जल्द बारिश की संभावना है। छिड़काव टालें और काटी हुई पराली को ढककर रखें।",
+  "tipStrongWind": "तेज हवा की संभावना है। कीटनाशक छिड़काव टालें और ढीली चीजें सुरक्षित करें।",
+  "tipHighHeat": "अधिक गर्मी का जोखिम है। सिंचाई सुबह जल्दी या शाम को करें।",
+  "tipHighHumidity": "नमी अधिक है। फफूंदी रोग के लक्षणों पर नजर रखें।",
+  "tipStableWeather": "मौसम अभी स्थिर है। नियमित खेत कार्य के लिए अच्छा समय है।",
+  "myProfile": "मेरी प्रोफाइल",
+  "signOut": "साइन आउट",
+  "signOutConfirmTitle": "साइन आउट करें?",
+  "signOutConfirmMessage": "आपको अपने फोन नंबर से फिर लॉगिन करना होगा।",
+  "cancel": "रद्द करें",
+  "appearance": "दिखावट",
+  "darkMode": "डार्क मोड",
+  "darkModeSubtitle": "ऐप में गहरे रंगों का उपयोग करें",
+  "language": "भाषा",
+  "languageSubtitle": "ऐप की भाषा चुनें",
+  "displayName": "डिस्प्ले नाम",
+  "nameUpdated": "नाम अपडेट हो गया!",
+  "addYourName": "अपना नाम जोड़ें",
+  "save": "सहेजें",
+  "myStrawListings": "मेरी पराली लिस्टिंग",
+  "myMachineListings": "मेरी मशीन लिस्टिंग",
+  "noStrawListingsYet": "अभी तक कोई पराली लिस्टिंग नहीं",
+  "noMachineListingsYet": "अभी तक कोई मशीन लिस्टिंग नहीं",
+  "available": "उपलब्ध",
+  "unavailable": "अनुपलब्ध",
+  "incomingRequests": "आने वाले अनुरोध",
+  "noIncomingRequestsYet": "अभी तक कोई अनुरोध नहीं आया",
+  "requestAccepted": "अनुरोध स्वीकार किया गया",
+  "requestRejected": "अनुरोध अस्वीकार किया गया",
+  "requestCancelled": "अनुरोध रद्द किया गया",
+  "myApplications": "मेरे आवेदन",
+  "noApplicationsYet": "आपने अभी तक किसी लिस्टिंग पर आवेदन नहीं किया है",
+  "noRequestsForStatus": "{status} अनुरोध नहीं हैं",
+  "@noRequestsForStatus": {
+    "placeholders": {
+      "status": {}
+    }
+  },
+  "filterAll": "सभी",
+  "statusPending": "लंबित",
+  "statusAccepted": "स्वीकृत",
+  "statusRejected": "अस्वीकृत",
+  "statusCancelled": "रद्द",
+  "reject": "अस्वीकार करें",
+  "accept": "स्वीकार करें",
+  "buyerLabel": "खरीदार: {phone}",
+  "@buyerLabel": {
+    "placeholders": {
+      "phone": {}
+    }
+  },
+  "strawRequestSummary": "पराली: {qty} टन @ Rs {price}/टन",
+  "@strawRequestSummary": {
+    "placeholders": {
+      "qty": {},
+      "price": {}
+    }
+  },
+  "machineRequestSummary": "{type} @ Rs {rate}/एकड़",
+  "@machineRequestSummary": {
+    "placeholders": {
+      "type": {},
+      "rate": {}
+    }
+  },
+  "machineFallbackName": "मशीन",
+  "strawRequestTitle": "पराली अनुरोध: {qty} टन",
+  "@strawRequestTitle": {
+    "placeholders": {
+      "qty": {}
+    }
+  },
+  "machineRequestTitle": "मशीन अनुरोध: {type}",
+  "@machineRequestTitle": {
+    "placeholders": {
+      "type": {}
+    }
+  },
+  "sellerLabel": "विक्रेता: {phone}",
+  "@sellerLabel": {
+    "placeholders": {
+      "phone": {}
+    }
+  },
+  "apply": "आवेदन करें",
+  "applyForStrawStock": "पराली स्टॉक के लिए आवेदन करें",
+  "applyForMachine": "मशीन के लिए आवेदन करें",
+  "requiredTonnes": "आवश्यक टन",
+  "applicationSubmittedToSeller": "विक्रेता को आवेदन भेज दिया गया।",
+  "applicationSubmittedToOwner": "मालिक को आवेदन भेज दिया गया।",
+  "rateDealTitle": "इस सौदे को रेट करें",
+  "experienceWith": "{name} के साथ आपका अनुभव कैसा रहा?",
+  "@experienceWith": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "reviewNoteOptional": "समीक्षा नोट (वैकल्पिक)",
+  "submitRating": "रेटिंग भेजें",
+  "ratingSubmittedThanks": "धन्यवाद! रेटिंग भेज दी गई।",
+  "couldNotOpenWhatsApp": "WhatsApp नहीं खुल सका।",
+  "filterListings": "लिस्टिंग फ़िल्टर करें",
+  "searchDistrict": "जिला खोजें",
+  "filter": "फ़िल्टर",
+  "reset": "रीसेट",
+  "noListingsMatchFilters": "आपके फ़िल्टर से कोई लिस्टिंग नहीं मिली।",
+  "districtFilterChip": "जिला: {district}",
+  "@districtFilterChip": {
+    "placeholders": {
+      "district": {}
+    }
+  },
+  "priceFilterChip": "कीमत: Rs {min}-Rs {max}",
+  "@priceFilterChip": {
+    "placeholders": {
+      "min": {},
+      "max": {}
+    }
+  },
+  "qtyFilterChip": "मात्रा: {min}-{max} टन",
+  "@qtyFilterChip": {
+    "placeholders": {
+      "min": {},
+      "max": {}
+    }
+  },
+  "pricePerTonneRange": "प्रति टन कीमत (Rs {min} - Rs {max})",
+  "@pricePerTonneRange": {
+    "placeholders": {
+      "min": {},
+      "max": {}
+    }
+  },
+  "quantityTonnesRange": "टन में मात्रा ({min} - {max})",
+  "@quantityTonnesRange": {
+    "placeholders": {
+      "min": {},
+      "max": {}
+    }
+  },
+  "shareOnWhatsApp": "WhatsApp पर साझा करें",
+  "applyForThisStock": "इस स्टॉक के लिए आवेदन करें",
+  "applyForThisMachine": "इस मशीन के लिए आवेदन करें",
+  "markDealDoneAndRate": "सौदा पूरा मानें और रेट करें",
+  "sendApplicationToMachineOwner": "{owner} को {machine} के लिए आवेदन भेजें?",
+  "@sendApplicationToMachineOwner": {
+    "placeholders": {
+      "owner": {},
+      "machine": {}
+    }
+  },
+  "strawMarketplaceTitle": "पराली बाज़ार",
+  "allListingsTab": "सभी लिस्टिंग",
+  "myListingsTab": "मेरी लिस्टिंग",
+  "sellStraw": "पराली बेचें",
+  "deleteListingTitle": "लिस्टिंग हटाएं?",
+  "deleteListingMessage": "यह आपकी लिस्टिंग स्थायी रूप से हटा देगा। इसे वापस नहीं किया जा सकता।",
+  "delete": "हटाएं",
+  "listingDeleted": "लिस्टिंग हट गई",
+  "listingPosted": "लिस्टिंग पोस्ट हो गई!",
+  "listingUpdated": "लिस्टिंग अपडेट हो गई!",
+  "myStrawEmpty": "आपने अभी तक कोई पराली लिस्टिंग नहीं की है।",
+  "noListingsYet": "अभी कोई लिस्टिंग नहीं",
+  "beFirstSellStraw": "जलाने के बजाय पराली बेचने वाले पहले किसान बनें।",
+  "listMyStraw": "मेरी पराली लिस्ट करें",
+  "youTag": "आप",
+  "tonnesValue": "{value} टन",
+  "@tonnesValue": {
+    "placeholders": {
+      "value": {}
+    }
+  },
+  "totalValueLabel": "कुल मूल्य: Rs {value}",
+  "@totalValueLabel": {
+    "placeholders": {
+      "value": {}
+    }
+  },
+  "changeHistory": "परिवर्तन इतिहास",
+  "edit": "संपादित करें",
+  "newLabel": "नया",
+  "editListing": "लिस्टिंग संपादित करें",
+  "listYourStraw": "अपनी पराली लिस्ट करें",
+  "yourName": "आपका नाम",
+  "districtExample": "जिला (जैसे पटियाला)",
+  "qtyTonnesShort": "मात्रा (टन)",
+  "pricePerTonneShort": "कीमत/टन (Rs)",
+  "enterValidPhoneNumber": "वैध फोन नंबर दर्ज करें",
+  "postListing": "लिस्टिंग पोस्ट करें",
+  "rentMachineTitle": "मशीन किराए पर लें",
+  "findMachinesTab": "मशीन खोजें",
+  "myMachinesTab": "मेरी मशीनें",
+  "listMyMachine": "मेरी मशीन लिस्ट करें",
+  "removeMachineListingTitle": "मशीन लिस्टिंग हटाएं?",
+  "removeMachineListingMessage": "यह आपकी मशीन को लिस्टिंग से स्थायी रूप से हटा देगा।",
+  "listingRemoved": "लिस्टिंग हट गई",
+  "machineListed": "मशीन लिस्ट हो गई!",
+  "myMachinesEmpty": "आपने अभी तक कोई मशीन लिस्ट नहीं की है।",
+  "noMachinesListedYet": "अभी कोई मशीन लिस्ट नहीं",
+  "ownHappySeederPrompt": "Happy Seeder है? इसे लिस्ट करें और Rs 1,500-2,500/एकड़ कमाएं।",
+  "perAcre": "/ एकड़",
+  "editMachine": "मशीन संपादित करें",
+  "listYourMachine": "अपनी मशीन लिस्ट करें",
+  "machineType": "मशीन प्रकार",
+  "ownerName": "मालिक का नाम",
+  "district": "जिला",
+  "ratePerAcre": "रेट प्रति एकड़ (Rs)",
+  "descriptionOptional": "विवरण (वैकल्पिक)",
+  "notesOptional": "टिप्पणी (वैकल्पिक)",
+  "contactPhone": "संपर्क फोन",
+  "enterValidNumber": "वैध नंबर दर्ज करें",
+  "availableNow": "अभी उपलब्ध",
+  "visibleToAllFarmers": "सभी किसानों को दिखाई देगी",
+  "hiddenFromSearch": "खोज से छिपी रहेगी",
+  "listMachine": "मशीन लिस्ट करें",
+
+  "listingExpired": "लिस्टिंग समाप्त हो गई",
+  "renewListing": "60 दिनों के लिए नवीनीकरण करें",
+  "listingRenewed": "लिस्टिंग सफलतापूर्वक नवीनीकृत हुई",
+  "expiresInDays": "{days} दिनों में समाप्त होगी",
+  "@expiresInDays": {
+    "placeholders": {
+      "days": {}
+    }
+  },
+
+  "navSchemes": "योजनाएं",
+  "schemesTitle": "सरकारी योजनाएं",
+  "schemesInfoBanner": "विवरण देखने के लिए किसी योजना पर टैप करें। आवेदन के लिए हेल्पलाइन पर कॉल करें।",
+  "callHelpline": "हेल्पलाइन पर कॉल करें",
+  "benefitLabel": "लाभ",
+  "eligibilityLabel": "पात्रता",
+
+  "scheme1Name": "CRMC – फसल अवशेष प्रबंधन",
+  "scheme1Desc": "फसल अवशेष प्रबंधन की केंद्रीय योजना हैप्पी सीडर, सुपर सीडर, स्ट्रॉ बेलर और पैडी स्ट्रॉ चॉपर सहित पराली प्रबंधन मशीनों पर 50% सब्सिडी प्रदान करती है। पंजाब में PADB के माध्यम से लागू की जाती है।",
+  "scheme1Benefit": "50% सब्सिडी, प्रति मशीन अधिकतम Rs 1.25 लाख",
+  "scheme1Eligibility": "पंजाब के व्यक्तिगत किसान, FPO और सहकारी समितियां",
+
+  "scheme2Name": "PADB उपकरण ऋण",
+  "scheme2Desc": "पंजाब कृषि विकास बोर्ड पराली प्रबंधन उपकरण खरीदने के लिए कम ब्याज पर ऋण देता है। पात्र किसानों के लिए 7 साल तक की किश्तों में सब्सिडी वाले ब्याज दर पर।",
+  "scheme2Benefit": "कम ब्याज ऋण, अधिकतम Rs 10 लाख",
+  "scheme2Eligibility": "वैध किसान क्रेडिट कार्ड या भूमि रिकॉर्ड वाले पंजाब के किसान",
+
+  "scheme3Name": "कस्टम हायरिंग सेंटर (CHC) सब्सिडी",
+  "scheme3Desc": "पराली प्रबंधन मशीनों से सुसज्जित कस्टम हायरिंग सेंटर स्थापित करने पर 40% सब्सिडी (अधिकतम Rs 40 लाख)। CHC पड़ोसी किसानों को मशीनें किराए पर दे सकते हैं।",
+  "scheme3Benefit": "40% सब्सिडी, CHC स्थापना पर अधिकतम Rs 40 लाख",
+  "scheme3Eligibility": "किसान उत्पादक संगठन (FPO), सहकारी समितियां और पंजीकृत समूह",
+
+  "scheme4Name": "SM-SHAM इन-सीटू प्रोत्साहन",
+  "scheme4Desc": "पंजाब सरकार की इन-सीटू पराली प्रबंधन योजना उन किसानों को सीधे प्रोत्साहन देती है जो पराली जलाने के बजाय खेत में ही पराली का प्रबंधन करते हैं। कृषि अधिकारी से सत्यापन के बाद DBT से बैंक खाते में राशि जमा होती है।",
+  "scheme4Benefit": "Rs 2,500 प्रति एकड़, DBT के माध्यम से",
+  "scheme4Eligibility": "सभी पंजाब किसान जो इन-सीटू पराली प्रबंधन अपनाते हैं। अपने जिला कृषि अधिकारी से संपर्क करें।",
+
+  "scheme5Name": "KVK निःशुल्क प्रशिक्षण",
+  "scheme5Desc": "पंजाब के कृषि विज्ञान केंद्र (KVK) हैप्पी सीडर संचालन, पराली बेलिंग तकनीक और पराली निपटान के वैकल्पिक तरीकों पर निःशुल्क प्रशिक्षण प्रदान करते हैं। प्रशिक्षण में व्यावहारिक क्षेत्र प्रदर्शन शामिल है।",
+  "scheme5Benefit": "निःशुल्क प्रशिक्षण और क्षेत्र प्रदर्शन",
+  "scheme5Eligibility": "सभी किसान। शेड्यूल के लिए अपने निकटतम KVK से संपर्क करें।"
+}
+
